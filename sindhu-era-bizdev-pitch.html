@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sindhu Yamsani — Era Biz Dev Pitch</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #E8EDBA;
+    background-image: radial-gradient(circle, #b8b86a 1px, transparent 1px);
+    background-size: 22px 22px;
+    min-height: 100vh;
+    padding: 52px 0 80px;
+  }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* Header */
+  .era-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #2C2A1A;
+    letter-spacing: 0.04em;
+    margin-bottom: 52px;
+  }
+
+  .logo-dots { display: flex; gap: 4px; align-items: center; }
+  .logo-dot { width: 9px; height: 9px; border-radius: 50%; }
+
+  /* Hero */
+  .hero { margin-bottom: 52px; }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #7A7A40;
+    margin-bottom: 16px;
+  }
+
+  .hero-h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.06;
+    color: #C94B2C;
+    margin-bottom: 24px;
+  }
+
+  .hero-h1 .orange { color: #D97B1A; }
+  .hero-h1 .dark { color: #2C2A1A; }
+
+  .from-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #5A5A30;
+  }
+
+  .pill {
+    display: inline-block;
+    padding: 4px 13px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .pill-coral { background: #F9C5B4; color: #7A2810; }
+  .pill-orange { background: #FAD98A; color: #7A4A00; }
+  .pill-green  { background: #C8E8A0; color: #2A5010; }
+  .pill-dark   { background: #2C2A1A; color: #E8EDBA; }
+
+  .rolling-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #2C2A1A;
+    color: #E8EDBA;
+    border-radius: 999px;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-left: auto;
+  }
+
+  .green-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #7EC850;
+    display: inline-block;
+  }
+
+  /* Cards */
+  .section-card {
+    background: #FAFAF0;
+    border-radius: 16px;
+    padding: 36px 40px;
+    margin-bottom: 20px;
+    border: 1px solid #D4D49A;
+  }
+
+  .section-num {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #9A9A50;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #2C2A1A;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .section-title .coral { color: #C94B2C; }
+  .section-title .orange { color: #D97B1A; }
+
+  .section-body {
+    font-size: 14.5px;
+    line-height: 1.8;
+    color: #3C3C1A;
+  }
+
+  /* Two col */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 22px;
+  }
+
+  .mini-card {
+    background: #E8EDBA;
+    border-radius: 12px;
+    padding: 20px;
+  }
+
+  .mini-card-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #7A7A40;
+    margin-bottom: 9px;
+  }
+
+  .mini-card-body {
+    font-size: 13px;
+    line-height: 1.65;
+    color: #2C2A1A;
+  }
+
+  /* Three col */
+  .three-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .step-card {
+    background: #FFF8EC;
+    border-radius: 12px;
+    padding: 20px 18px;
+    border: 1px solid #F0D090;
+  }
+
+  .step-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #D97B1A;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .step-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #2C2A1A;
+    margin-bottom: 6px;
+  }
+
+  .step-body {
+    font-size: 12px;
+    color: #5A4A10;
+    line-height: 1.65;
+  }
+
+  /* Green highlight block */
+  .green-block {
+    background: #E0F0D0;
+    border-radius: 12px;
+    padding: 20px 22px;
+    border: 1px solid #A8D070;
+    margin-top: 16px;
+  }
+
+  .green-block .mini-card-label { color: #2A5010; }
+  .green-block .mini-card-body  { color: #1A3A08; }
+
+  /* Cred grid */
+  .cred-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 20px;
+    margin-top: 4px;
+  }
+
+  .cred-card {
+    background: #E8EDBA;
+    border-radius: 12px;
+    padding: 20px 22px;
+  }
+
+  .cred-stat {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: #C94B2C;
+    line-height: 1;
+    margin-bottom: 5px;
+  }
+
+  .cred-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #2C2A1A;
+    margin-bottom: 5px;
+  }
+
+  .cred-context {
+    font-size: 12px;
+    color: #5A5A30;
+    line-height: 1.6;
+  }
+
+  /* Why Era block */
+  .why-era-block {
+    background: #FFF8EC;
+    border-radius: 12px;
+    padding: 22px 24px;
+    border: 1px solid #F0D090;
+    margin-top: 4px;
+  }
+
+  .why-era-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #9A6A00;
+    margin-bottom: 10px;
+  }
+
+  .why-era-body {
+    font-size: 13.5px;
+    line-height: 1.8;
+    color: #2C2A1A;
+  }
+
+  /* Ask block */
+  .ask-block {
+    background: #C94B2C;
+    border-radius: 16px;
+    padding: 36px 40px;
+    margin-bottom: 20px;
+  }
+
+  .ask-block .section-num   { color: #F9C5B4; }
+  .ask-block .section-title { color: #FAFAF0; margin-bottom: 14px; }
+  .ask-block .section-body  { color: #FAEAE4; }
+
+  /* Divider */
+  .section-divider {
+    border: none;
+    border-top: 1px dashed #C4C480;
+    margin: 8px 0 20px;
+  }
+
+  /* Sig */
+  .sig-block {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 28px 0 0;
+  }
+
+  .sig-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-style: italic;
+    color: #2C2A1A;
+    margin-bottom: 5px;
+  }
+
+  .sig-detail {
+    font-size: 12.5px;
+    color: #7A7A40;
+    line-height: 1.8;
+  }
+
+  .deco {
+    color: #C94B2C;
+    font-size: 20px;
+    letter-spacing: 0.2em;
+    text-align: right;
+  }
+
+  .jobs-link {
+    font-size: 11px;
+    color: #9A9A50;
+    margin-top: 6px;
+    text-align: right;
+  }
+
+  @media (max-width: 600px) {
+    .hero-h1 { font-size: 38px; }
+    .two-col, .three-col, .cred-grid { grid-template-columns: 1fr; }
+    .page { padding: 0 18px; }
+    .section-card, .ask-block { padding: 26px 22px; }
+    .rolling-pill { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Logo -->
+  <div class="era-logo">
+    <div class="logo-dots">
+      <div class="logo-dot" style="background:#4E9BE8;"></div>
+      <div class="logo-dot" style="background:#E85E8A;"></div>
+      <div class="logo-dot" style="background:#F0C040;"></div>
+    </div>
+    era &nbsp;/&nbsp; biz dev application
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-eyebrow">a pitch from Sindhu Yamsani</div>
+    <div class="hero-h1">
+      so you want to <span class="orange">grow</span> your<br>
+      <span class="dark">partner</span> <span class="coral">era?</span>
+    </div>
+    <div class="from-bar">
+      <span class="pill pill-coral">strategy</span>
+      <span class="pill pill-orange">biz dev</span>
+      <span class="pill pill-green">two plays, one thesis</span>
+      <span class="rolling-pill"><span class="green-dot"></span> ready to build</span>
+    </div>
+  </div>
+
+  <!-- The Thesis -->
+  <div class="section-card">
+    <div class="section-num">the thesis</div>
+    <div class="section-title">Era wins by becoming <span class="coral">unavoidable.</span></div>
+    <div class="section-body">
+      Era just came out of stealth. The platform is real. The vision is compelling. But at $11M seed stage, the question isn't whether Era is right -- it's whether Era gets to be the default intelligence layer before someone bigger moves in. That means two things happening in parallel: convert the best device companies onto Era's platform now, and own the next generation of hardware designers before anyone else does.
+    </div>
+    <div class="two-col">
+      <div class="mini-card">
+        <div class="mini-card-label">play 1 -- now</div>
+        <div class="mini-card-body">Taya is building their own AI stack from scratch. They don't need to. Era is exactly the infrastructure they'd pay for -- and they're pre-ship, which means there's still time.</div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-card-label">play 2 -- pipeline</div>
+        <div class="mini-card-body">RISD, Parsons, CMU, MIT Media Lab. Students building Era-powered thesis projects means a constant flow of novel use cases, press, and future paying customers.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Play 1 -->
+  <div class="section-card">
+    <div class="section-num">play 1 &nbsp;/&nbsp; the B2B pitch</div>
+    <div class="section-title"><span class="orange">Taya</span> as an Era platform customer.</div>
+    <div class="section-body">
+      Taya just raised $5M to build an AI necklace -- jewelry-first, privacy-first, voice capture on demand. Their founder Elena Wagenmans is ex-Apple. Their investors are MaC Ventures, Female Founders Fund, and a16z speedrun. They sold out their first pre-order batch without paid marketing.<br><br>
+      Here's the problem: they're building their own intelligence stack. That's months of engineering time, infrastructure cost, and distraction from what they're actually good at -- hardware and brand. Era solves everything they'd need to build: 130+ LLMs, dynamic model routing, connectivity management, voice customization. Taya's "dead battery test" (would you still wear it if the tech failed?) only works if the tech is reliably great. That's Era's job.
+    </div>
+    <div class="three-col">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-label">The ask for Taya</div>
+        <div class="step-body">Run Era's platform on their pre-ship prototype for 60 days. Compare latency, reliability, and model flexibility against their current stack.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-label">Why now</div>
+        <div class="step-body">Taya is pre-ship. This is the window. Once they harden their own stack, switching costs go up and the conversation gets harder.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-label">Why Era wins</div>
+        <div class="step-body">Taya on Era proves the platform works for beauty-forward, fashion-first wearables -- not just maker experiments. That's a reference customer worth 10 press hits.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Play 2 -->
+  <div class="section-card">
+    <div class="section-num">play 2 &nbsp;/&nbsp; the ecosystem bet</div>
+    <div class="section-title">Own the next generation of <span class="coral">hardware designers.</span></div>
+    <div class="section-body">
+      Primavera proved artists will build remarkable things with Era's platform when given access. The next step isn't another artist showcase -- it's going upstream to where designers are trained. RISD, Parsons, CMU, and MIT Media Lab are producing the exact people who will build the Tayas and Sandbars of 2028.
+    </div>
+    <div class="two-col">
+      <div class="mini-card">
+        <div class="mini-card-label">what Era offers</div>
+        <div class="mini-card-body">Free devkits + platform access for thesis and studio projects. One Era contact as a mentor per program. End-of-year showcase rights for the best builds.</div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-card-label">what Era gets back</div>
+        <div class="mini-card-body">Novel use cases Era's own team wouldn't think of. Press from student showcases. First-look hiring rights. And a cohort of designers who default to Era when they go build real companies.</div>
+      </div>
+    </div>
+    <div class="green-block">
+      <div class="mini-card-label">why this is low-cost, high-return at seed stage</div>
+      <div class="mini-card-body">Devkits are cheap. The platform already exists. A part-time university partnerships coordinator is one hire. And the payoff is 4-year compounding: every cohort of students becomes next year's cohort of founders.</div>
+    </div>
+  </div>
+
+  <!-- Why Me -->
+  <div class="section-card">
+    <div class="section-num">why me</div>
+    <div class="section-title">I find the angle <span class="coral">before</span> it becomes <span class="orange">obvious.</span></div>
+    <p class="section-body" style="margin-bottom: 22px;">
+      I'm Sindhu Yamsani -- a Johns Hopkins Engineering Management student (graduating Dec 2026) with a CS background and a track record of doing strategy work that moves real numbers. I've spent the last year inside fintech, surgical operations, and medical device go-to-market -- always the person mapping the messy middle between what the product does and what the market actually needs.
+    </p>
+    <div class="cred-grid">
+      <div class="cred-card">
+        <div class="cred-stat">85%</div>
+        <div class="cred-label">Faster loan processing</div>
+        <div class="cred-context">At Deloitte, supported automation of Salesforce workflows for a $204B financial services client -- cutting processing from 15 days to 2.</div>
+      </div>
+      <div class="cred-card">
+        <div class="cred-stat">33%</div>
+        <div class="cred-label">OR turnover reduction</div>
+        <div class="cred-context">At JHU Hospital, 20+ stakeholder interviews and workflow mapping led to proposals projected to free up ~200 additional surgeries per year.</div>
+      </div>
+      <div class="cred-card">
+        <div class="cred-stat">11+</div>
+        <div class="cred-label">Customer interviews, Checkpoint Surgical</div>
+        <div class="cred-context">Synthesized adoption barriers for a medical device and shaped GTM strategy targeting 15% user growth -- in under 3 months.</div>
+      </div>
+      <div class="cred-card">
+        <div class="cred-stat">85%</div>
+        <div class="cred-label">Query latency cut at Hexagon</div>
+        <div class="cred-context">Re-architected an internal search product, unified distributed data sources, improved UX for 150+ users, and shipped 3 weeks ahead of schedule.</div>
+      </div>
+    </div>
+    <div class="why-era-block">
+      <div class="why-era-label">why Era specifically</div>
+      <div class="why-era-body">
+        Era is a platform play disguised as a cultural moment -- and that combination is exactly what makes the biz dev role hard and interesting. You need someone who can speak to a founder like Elena Wagenmans at Taya in her language (design, privacy, brand), and also build the partnership structure that actually holds. I've done both sides of that: qualitative research that shapes strategy, and process work that makes it stick. I'm not looking for a role where I execute someone else's playbook. I want to help write Era's.
+      </div>
+      <div style="margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap;">
+        <span class="pill pill-coral">strategy + ops</span>
+        <span class="pill pill-orange">CS + engineering background</span>
+        <span class="pill pill-green">Hopkins MSEM</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- The Ask -->
+  <div class="ask-block">
+    <div class="section-num">the ask</div>
+    <div class="section-title">20 minutes to pressure-test this.</div>
+    <div class="section-body">
+      I'm not pitching a finished strategy -- I'm pitching the reasoning, and I want to stress-test it with whoever at Era is thinking about where the first real platform customers come from. I've done this kind of work before: finding the angle before it's obvious, building the structure that makes it stick. I'd bring that here.<br><br>
+      syamsan1@jh.edu
+    </div>
+  </div>
+
+  <!-- Sig -->
+  <div class="sig-block">
+    <div>
+      <div class="sig-name">Sindhu Yamsani</div>
+      <div class="sig-detail">
+        Johns Hopkins MSEM &nbsp;&middot;&nbsp; Ex-Deloitte, JHU Hospital, Checkpoint Surgical<br>
+        syamsan1@jh.edu
+      </div>
+    </div>
+    <div>
+      <div class="deco">✺ ❀ ✺</div>
+      <div class="jobs-link">jobs@era.world</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
